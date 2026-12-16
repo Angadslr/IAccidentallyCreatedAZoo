@@ -1,0 +1,81 @@
+{
+	"name": "IAccidentallyCreatedAZoo",
+	"tree": {
+		"$className": "DataModel",
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			"ServerScripts": {
+				"$path": "src/ServerScriptService/ServerScripts"
+			}
+		},
+		"StarterPlayer": {
+			"$className": "StarterPlayer",
+			"StarterPlayerScripts": {
+				"$className": "StarterPlayerScripts",
+				"Client": {
+					"$path": "src/StarterPlayer/StarterPlayerScripts/Client"
+				}
+			},
+			"StarterCharacterScripts": {
+				"$className": "StarterCharacterScripts"
+			},
+			"StarterGear": {
+				"$className": "StarterGear"
+			}
+		},
+		"ReplicatedFirst": {
+			"$className": "ReplicatedFirst"
+		},
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"lib": {
+				"$path": "src/ReplicatedStorage/lib"
+			}
+		},
+		"Lighting": {
+			"$className": "Lighting"
+		},
+		"SoundService": {
+			"$className": "SoundService"
+		},
+		"Teams": {
+			"$className": "Teams"
+		},
+		"CommandService": {
+			"$className": "CommandService"
+		},
+		"Chat": {
+			"$className": "Chat"
+		},
+		"StarterGui": {
+			"$className": "StarterGui",
+			"ScreenGui": {
+				"$path": "src/StarterGui/ScreenGui.rbxmx"
+			}
+		},
+		"StarterPack": {
+			"$className": "StarterPack",
+			"Tool": {
+				"$path": "src/StarterPack/Tool.rbxm"
+			}
+		},
+		"Workspace": {
+			"$className": "Workspace",
+			"$properties": {
+				"FilteringEnabled": true
+			},
+			"Map": {
+				"$path": "src/Workspace/Map.rbxmx"
+			}
+		},
+		"Physics": {
+			"$className": "Physics"
+		},
+		"Decoration": {
+			"$className": "Decoration"
+		},
+		"LocalizationService": {
+			"$className": "LocalizationService"
+		}
+	}
+}
