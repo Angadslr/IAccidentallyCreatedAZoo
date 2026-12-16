@@ -1,0 +1,16 @@
+{
+    "Luau.Analyzer.DirSource": ["src"],
+    "Luau.Analyzer.SearchPaths": [
+        "src",
+        "%LOCALAPPDATA%/Roblox/Plugins"
+    ],
+    "Luau.Analyzer.Library": [
+        "Roact",
+        "RoactRoblox",
+        "Knit",
+        "Rojo"
+    ],
+    "Luau.Server.SourceDir": "src/ServerScriptService",
+    "Luau.Client.SourceDir": "src/StarterPlayer/StarterPlayerScripts",
+    "Luau.Analyzer.SuppressedCategories": []
+}
